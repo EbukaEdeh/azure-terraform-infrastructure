@@ -1,11 +1,14 @@
 variable "name_prefix" {
-  type = string
+  description = "Short prefix used to derive the storage account name (lowercased, non-alphanumeric characters stripped)."
+  type        = string
 }
 
 variable "location" {
-  type = string
+  description = "Azure region for the storage account."
+  type        = string
 }
 
 variable "resource_group_name" {
-  type = string
+  description = "Name of the resource group the storage account is created in."
+  type        = string
 }

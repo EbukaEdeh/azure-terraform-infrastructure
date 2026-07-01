@@ -1,21 +1,26 @@
 variable "name_prefix" {
-  type = string
+  description = "Short prefix applied to every resource name created by this module."
+  type        = string
 }
 
 variable "location" {
-  type = string
+  description = "Azure region for all resources in this module."
+  type        = string
 }
 
 variable "resource_group_name" {
-  type = string
+  description = "Name of the resource group these resources are created in."
+  type        = string
 }
 
 variable "vnet_cidr" {
-  type = string
+  description = "Address space for the virtual network."
+  type        = string
 }
 
 variable "subnet_cidr" {
-  type = string
+  description = "Address space for the app subnet."
+  type        = string
 }
 
 variable "allowed_admin_ip" {
