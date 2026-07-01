@@ -46,4 +46,8 @@ resource "azurerm_linux_virtual_machine" "this" {
   }
 
   disable_password_authentication = true
+
+  # Blocks arbitrary VM extension installs (a common privilege-escalation path)
+  # since this VM has no legitimate need for extensions.
+  allow_extension_operations = false
 }
