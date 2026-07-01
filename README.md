@@ -32,8 +32,10 @@ flowchart TB
 
 ## Repo structure
 
+GitHub repo name: **azure-terraform-infrastructure**
+
 ```
-project-1-terraform-infra/
+azure-terraform-infrastructure/
 ├── backend.tf.example      # remote state config, activated on go-live day
 ├── providers.tf
 ├── variables.tf
