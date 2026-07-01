@@ -1,0 +1,12 @@
+# Copy to terraform.tfvars and fill in real values. terraform.tfvars is gitignored —
+# never commit your real admin IP or SSH key.
+
+name_prefix          = "proj1-dev"
+location             = "westeurope"
+resource_group_name  = "proj1-dev-rg"
+vnet_cidr            = "10.0.0.0/16"
+subnet_cidr          = "10.0.1.0/24"
+allowed_admin_ip     = "203.0.113.10/32" # replace with your real public IP, /32 only
+vm_size              = "Standard_B1s"
+admin_username       = "azureadmin"
+admin_ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAA... your-key-here"

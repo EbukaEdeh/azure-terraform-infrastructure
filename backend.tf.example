@@ -1,0 +1,11 @@
+# Rename to backend.tf on go-live day, once the state storage account exists
+# (see README Phase 3 — it must be created manually, chicken-and-egg).
+#
+# terraform {
+#   backend "azurerm" {
+#     resource_group_name  = "tfstate-rg"
+#     storage_account_name = "tfstate<uniqueid>"
+#     container_name       = "tfstate"
+#     key                  = "project1.terraform.tfstate"
+#   }
+# }
